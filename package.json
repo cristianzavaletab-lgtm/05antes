@@ -1,0 +1,22 @@
+{
+  "name": "proyecto-motores-plantilla",
+  "version": "1.0.0",
+  "description": "Tres versiones de una página web usando Pug, HBS y EJS",
+  "main": "index.js",
+  "scripts": {
+    "start:pug": "node pug-version/app.js",
+    "start:hbs": "node hbs-version/app.js",
+    "start:ejs": "node ejs-version/app.js",
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["pug", "hbs", "ejs", "template-engines"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "hbs": "^4.2.0",
+    "pug": "^3.0.3"
+  }
+}

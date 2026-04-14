@@ -1,0 +1,29 @@
+doctype html
+html(lang="es")
+  head
+    meta(charset="UTF-8")
+    title= titulo
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+      }
+      .container {
+        text-align: center;
+        padding: 40px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+      }
+      h1 { font-size: 2.5em; margin-bottom: 10px; }
+      p { font-size: 1.2em; opacity: 0.9; }
+  body
+    .container
+      h1= titulo
+      p= mensaje

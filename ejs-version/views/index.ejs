@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title><%= titulo %></title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+        }
+        .card {
+            background: rgba(255,255,255,0.2);
+            padding: 50px;
+            border-radius: 25px;
+            text-align: center;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        h1 { 
+            font-size: 3em; 
+            margin: 0 0 20px 0;
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .date { margin-top: 20px; font-size: 0.9em; opacity: 0.8; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1><%= titulo %></h1>
+        <p><%= mensaje %></p>
+        <div class="date">Fecha: <%= fecha %></div>
+        
+        <% if (true) { %>
+            <small>✨ Renderizado con EJS</small>
+        <% } %>
+    </div>
+</body>
+</html>
